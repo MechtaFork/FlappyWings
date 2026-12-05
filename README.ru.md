@@ -4,9 +4,9 @@
 
 **Летучая птичка (Flappy Wings) - игра «пролети между колоннами» на одной HTML-странице: птичка летит сама, а вы машете её крыльями. Работает в браузере без сервера и без интернета: откройте `index.html` или играйте онлайн.**
 
-[**▶ Играть онлайн →**](https://alexalesha.github.io/FlappyWings/) &nbsp;·&nbsp; [English version of this file](README.md)
+[**▶ Играть онлайн →**](https://mechtafork.github.io/FlappyWings/) &nbsp;·&nbsp; [English version of this file](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/FlappyWings/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/FlappyWings/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
@@ -58,7 +58,7 @@ node tests/mutate.js     # мутационная проверка: сломан
 
 ## История
 
-Игра сделана в сборнике [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) (папка `web/flappy-wings`), там же она запускается в «Хабе» ([играть там](https://alexalesha.github.io/)). Здесь игра со своей историей коммитов.
+Игра сделана в сборнике [Hub](https://github.com/MechtaFork/MechtaFork.github.io) (папка `web/flappy-wings`), там же она запускается в «Хабе» ([играть там](https://mechtafork.github.io/)). Здесь игра со своей историей коммитов.
 
 ## Лицензия
 

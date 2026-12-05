@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Flappy Wings: fly between columns, three difficulty levels, medals and records, in one HTML page (fan-made)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/FlappyWings/",
+  "homepage": "https://mechtafork.github.io/FlappyWings/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/FlappyWings.git"
+    "url": "git+https://github.com/MechtaFork/FlappyWings.git"
   },
   "scripts": {
     "test": "playwright test",
